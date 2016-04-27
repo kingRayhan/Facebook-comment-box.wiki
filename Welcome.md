@@ -1,9 +1,9 @@
 A countDown plugin for wordpress which is works through shortcode!
 
-== Description ==
+# Description
 Easy Countdowner allows you to display a countdown on your post or page. The easiest way to place your full customizable HTML5 Countdown Timer. Just click on the countDowner button at tinyMce editor , provide settings information and click ok.
 	
-= List of features: =
+## List of features:
 * No flash, only javascript!
 * Customize of colors for text and background
 * Set the texts for date, time
@@ -16,7 +16,7 @@ Easy Countdowner allows you to display a countdown on your post or page. The eas
 
 
 
-= Tested on =
+## Tested on 
 * Mac Firefox   :)
 * Mac Safari    :)
 * Mac Chrome    :)
